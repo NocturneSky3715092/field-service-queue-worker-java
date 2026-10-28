@@ -1,0 +1,19 @@
+# field-service-queue-worker-java
+
+> A Java queue worker that dispatches work-order photos and technician follow-up jobs.
+
+## What this repository proves
+
+User outcome: A runnable Java boundary for dispatching field-service jobs with explicit rate-limit handling.
+Use case: field-service-dispatch
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `queue.publish`
+
+Infrai capabilities used: queue.create, queue.publish
+Runnable entry points: see README.md
+Verification sources: `src/test/java/example/fieldservice/FieldServiceWorkerTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
